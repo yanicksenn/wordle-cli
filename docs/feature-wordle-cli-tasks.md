@@ -1,0 +1,25 @@
+# Feature: Wordle CLI
+
+- [ ] **Task 1: Set up the Go project.**
+    - Initialize a new Go module.
+    - Create the `main.go` file.
+- [ ] **Task 2: Implement the core game logic.**
+    - Create a `game.go` file.
+    - Implement the game state, word lists, and win/loss conditions.
+    - Implement the logic for checking guesses and coloring letters.
+- [ ] **Task 3: Create the Bubble Tea UI.**
+    - Create a `model.go` file for the Bubble Tea model.
+    - Implement the `Init`, `Update`, and `View` methods.
+    - Display the Wordle grid and keyboard.
+- [ ] **Task 4: Handle user input.**
+    - Capture keyboard input for guessing words.
+    - Handle submitting guesses and backspace.
+- [ ] **Task 5: Add styling.**
+    - Use `lipgloss` to style the UI elements, including the grid and keyboard.
+    - Implement the green, yellow, and gray color scheme.
+- [ ] **Task 6: Write unit tests.**
+    - Create `game_test.go` and `model_test.go`.
+    - Write tests for the game logic and model updates.
+- [ ] **Task 7: Finalize the application.**
+    - Add any necessary error handling.
+    - Write a `README.md` with instructions on how to run the game.
